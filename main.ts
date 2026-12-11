@@ -33,4 +33,4 @@ for (const address of posts) {
 
 mkdirSync(OUTPUT_DIR, { recursive: true });
 copyFileSync(source, join(OUTPUT_DIR, 'POSTS.json'));
-console.log(`handed in ${posts.length} post(s) from POSTS.json`);
+console.log(`handed in ${posts.length} post(s) from POSTS.json to ${OUTPUT_DIR}`);
